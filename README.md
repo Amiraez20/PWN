@@ -1,5 +1,5 @@
 # TP Android - Challenge Snake
-
+*Auteur: EZBIRI Amira*
 ## Objectif
 Exploiter une application Android protégée par des contrôles anti-root, anti-émulateur et anti-Frida, puis déclencher la classe cachée `BigBoss` via une désérialisation YAML dangereuse pour récupérer le flag dans `logcat`.
 
